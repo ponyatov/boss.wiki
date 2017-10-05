@@ -1,8 +1,8 @@
 Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native macchine code
 
-== What is web3.11 ==
+== [[What is web3.11]] ==
 
-
+Features:
 * full-sized Java in browser
 * optimized for realtime graphics, games and CAD
 * run Windows in browser
