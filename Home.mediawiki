@@ -17,3 +17,4 @@ Require:
 * [[machomatic]] package manager
 * virtualized file system
 * [[neo4j]] graph db 
+* clustered SmallTalk
