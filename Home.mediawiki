@@ -1,9 +1,9 @@
 Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native macchine code
 
-* run native code
 * full-sized Java in browser
 * optimized for realtime graphics, games and CAD
 * able to run any [[Linux]] application
+* run native code (ARM for [[speed equalization]] with x86)
 
 Require:
 * tabbed [[QEMU]] system-arm (for speed equality with x86)
