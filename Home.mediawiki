@@ -1,1 +1,18 @@
-Welcome to the boss wiki!
+Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native macchine code
+
+* run native code
+* full-sized Java in browser
+* optimized for realtime graphics, games and CAD
+* able to run any [[Linux]] application
+
+Require:
+* tabbed [[QEMU]] system-arm (for speed equality with x86)
+* native JS compiler
+* [[HTML render engine]] able to run in bare metal mode
+* tiny hard-realtime os microkernel (L4ka, mach, ecos, freertos,..?)
+* and embedded Linux builded with [[BuildRoot]] as fallback on no microkernel
+* Plan9 networking between VMs for IPC
+* tiny fast hardRT messaging queue for IPC
+* [[machomatic]] package manager
+* virtualized file system
+* [[neo4j]] graph db 
