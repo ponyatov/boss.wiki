@@ -1,0 +1,17 @@
+Some fixes must be added to [https://www.qemu.org QEMU] to run it as [https://github.com/ponyatov/boss/wiki web311] browser:
+* '''tabbed interface''' (multiple VM instances with tabs at top of common window)
+* some sort of [[IPC]]:
+* '''shared memory''' between VM instances (and API to create/share areas of emulated RAM)
+* '''message passing''' via shared LAN and host network port
+* it will be good to have '''microkernel''' API ''embedded into QEMU engine'' able to call it from low-level (web) assembly code
+
+For using on mobile devices
+* must be QEMU version for [[QEMU for Android|Android]] and [[QEMU for iOS|iOS]] devices
+
+<br>
+'''System must be simple for simple task, and have enought power for complex tasks.'''
+
+<br>
+So we can use 
+* [[qemu-system-arm]] for [[speed equalization]] on all devices, and
+* [[qemu-system-i386]]/[qemu-system-amd64]] for running data crunching/server tasks
