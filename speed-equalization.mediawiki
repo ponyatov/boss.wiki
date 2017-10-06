@@ -1,2 +1,2 @@
 Modern x86 system too fast comparing to Rasperry Pi.
-For '''speed equalization''' we can use [[QEMU|qemu]]-system-arm on x86 and use Raspberry as hardware browser
+For '''speed equalization''' we can use [[qemu-system-arm]] on x86 and use Raspberry as hardware browser
