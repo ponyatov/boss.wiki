@@ -1,3 +1,10 @@
+Taking in mind some trends:
+* [http://webassembly.org/ WebAssembly]
+* [https://hackernoon.com/javascript-compilation-epoch-ebfb7b5bb664 Native JavaScript compilation]
+* Goole [https://developer.chrome.com/native-client (Portable) Native Client]
+
+let us do forward jump and do a vile proposition:
+
 === Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native machine code ===
 
 == [[What is web3.11]] ==
