@@ -1,23 +1,24 @@
-Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native macchine code
+=== Core idea: browser is set of virtual machines ([[QEMU]] powered) runs native machine code ===
 
 == [[What is web3.11]] ==
 
 Features:
 * full-sized Java in browser
-* optimized for realtime graphics, games and CAD
+* optimized for realtime graphics, games, and CAD
 * run Windows in browser
 * able to run any [[Linux]] application
 * run native code (ARM for [[speed equalization]] with x86)
 
 Require:
 * tabbed [[QEMU]] system-arm (for speed equality with x86)
-* native JS compiler
+* [[native JS compiler]]
 * [[HTML render engine]] able to run in bare metal mode
 * tiny hard-realtime os microkernel (L4ka, mach, ecos, freertos,..?)
-* and embedded Linux builded with [[BuildRoot]] as fallback on no microkernel
+* or [[QEMU microkernel API|microkernel]] embedded into QEMU engine
+* embedded Linux builded with [[BuildRoot]] as fallback on no microkernel OS for first time
 * Plan9 networking between VMs for IPC
 * tiny fast hardRT messaging queue for IPC
 * [[machomatic]] package manager
-* virtualized file system
+* virtualized file system (shared area, and private FS for every VM/page, plan9 enabled)
 * [[neo4j]] graph db 
 * clustered SmallTalk
