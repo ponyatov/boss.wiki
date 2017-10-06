@@ -22,3 +22,6 @@ Require:
 * virtualized file system (shared area, and private FS for every VM/page, plan9 enabled)
 * [[neo4j]] graph db 
 * clustered SmallTalk
+
+<hr>
+It is just joke, but who knows...
